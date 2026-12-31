@@ -1,6 +1,6 @@
 # YZTA Datathon 2026 — Bilişsel Performans Skoru Tahmini
 
-[![Kaggle](https://img.shields.io/badge/Kaggle-YZTA%202026%20Datathon-20BEFF?logo=kaggle&logoColor=white)](https://www.kaggle.com/competitions/yzta-2026-datathon/leaderboard)
+![Kaggle](https://img.shields.io/badge/Kaggle-YZTA%202026%20Datathon-20BEFF?logo=kaggle&logoColor=white)
 [![Private LB](https://img.shields.io/badge/Private%20Leaderboard-25.%20S%C4%B1ra-success)](#yarışma-sonucu)
 [![Metric](https://img.shields.io/badge/Metrik-RMSE-blue)](#model-sonuçları)
 [![Best OOF](https://img.shields.io/badge/Best%20OOF%20RMSE-1.2144-brightgreen)](#model-sonuçları)
@@ -16,7 +16,7 @@ Bu repo, baştan sona çalıştırılabilir, tüm grafik ve çıktıları gömü
 | Bilgi | Detay |
 |---|---|
 | **Düzenleyen** | Google Yapay Zeka ve Teknoloji Akademisi (YZTA) |
-| **Yarışma** | [YZTA 2026 Datathon](https://www.kaggle.com/competitions/yzta-2026-datathon/leaderboard) |
+| **Yarışma** | YZTA 2026 Datathon *(Kaggle)* |
 | **Takım** | 2 kişi |
 | **Final Sıralaması** | **Private Leaderboard — 25. sıra** |
 | **Problem Tipi** | Tabular Regresyon (`bilissel_performans_skoru`, `0–10` aralığı) |
@@ -134,7 +134,7 @@ Model kararlarını yorumlamak için hem **CatBoost Feature Importance** hem de 
 
 ### Kaggle Üzerinde
 Veri setine yarışma erişiminiz varsa:
-1. [YZTA 2026 Datathon](https://www.kaggle.com/competitions/yzta-2026-datathon) veri setini notebook'a ekleyin.
+1. YZTA 2026 Datathon veri setini notebook'a ekleyin.
 2. `yzta-datathon-2026.ipynb` dosyasını açıp **Run All** ile baştan sona çalıştırın.
 
 ### Yerel Ortamda
